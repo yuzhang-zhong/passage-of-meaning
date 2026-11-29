@@ -116,3 +116,14 @@ Passage of Meaning is an interactive digital-humanities atlas of **diachronic le
 The interface separates senses, evidence, media, stability, and disputes. Timeline nodes represent dated source material, **not first attestations**; connecting lines are editorial relationships, not corpus-frequency measurements. AI assists discovery and implementation, while source selection and interpretation require human review.
 
 Clone the repository, run `pnpm install --frozen-lockfile`, then `pnpm dev`. The app uses bundled data with no database or model API key. Reader-submitted examples remain in browser-local storage rather than a shared research corpus.
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源数字人文与交互可视化项目系列：
+
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — 《红楼梦》120 回大观园情绪热力地图与 D3 人物关系图谱。
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — 18 章 274 条 A/B/C 研究证据分级的人际关系与沟通指南及在线检索应用。
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — 薯条建筑师：零构建 Three.js + cannon-es 3D 物理薯条搭塔网页游戏。
+- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases) — 像素斑斑：透明像素风三花小猫 Windows 桌宠安装包与使用指南。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。

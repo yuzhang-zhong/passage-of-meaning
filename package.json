@@ -29,7 +29,19 @@
     "historical-quotes",
     "textbook",
     "corpus-linguistics",
-    "timeline-visualization"
+    "timeline-visualization",
+    "passage-of-meaning",
+    "diachronic-linguistics",
+    "semantic-shift",
+    "chinese-etymology",
+    "conceptual-history",
+    "begriffsgeschichte",
+    "wasei-kango",
+    "react",
+    "typescript",
+    "vite",
+    "data-visualization",
+    "offline-first"
   ],
   "license": "MIT"
 }

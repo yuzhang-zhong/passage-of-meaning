@@ -117,3 +117,14 @@ General LLMs and unsourced **Baidu Baike** pages frequently invent folk etymolog
 AI assists interface implementation, catalog expansion, and candidate-evidence retrieval. Sense classification, exclusion of sensitive contexts, year checks, and source selection still require item-by-item human review. Research scripts and candidate-selection records remain in the repository.
 
 “已核验” is an editorial state in this project, not independent academic certification. Before citation, teaching, or formal research, check the original document, edition, completeness of the quotation, and date. Research-stage entries should not be treated as equally mature as the closely curated stories.
+
+## Related Projects
+
+Part of the open-source digital humanities & interactive visualization portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — Interactive 120-chapter Next.js + D3 emotional landscape & relationship network for *Dream of the Red Chamber*.
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — Evidence-informed 18-chapter handbook & searchable web app with A/B/C study evidence grades.
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — *FriesCraft*: Zero-build Three.js + cannon-es 3D rigid-body physics browser game.
+- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases) — *Pixel Banban*: Transparent pixel-art calico cat Windows desktop pet.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
