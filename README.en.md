@@ -1,25 +1,22 @@
 <div align="center">
 
-# 词渡 · Passage of Meaning: Chinese Semantic Change Corpus Atlas
+# 词渡 · Passage of Meaning
 
 <a id="english"></a>
-**Compare dated examples of a word, then go back to the source to read it in context.**
-
-An evidence-led digital-humanities web atlas for exploring Chinese word histories, etymology, and diachronic semantic change across centuries, backed by dated corpus examples, classic textbook passages, and A/B/C evidence grades.
 
 **English** · [简体中文](README.md)
+
+Compare dated examples of a Chinese word across centuries, then go back to the source to read it in context.
 
 [Explore](#从一个熟悉的词出发) · [Screenshots](#看得见依据也看得见空白) · [Run locally](#本地运行) · [Evidence and method](#证据如何进入界面) · [Human review](#ai-与人工复核)
 
 </div>
 
-> **Quick answer:** Passage of Meaning is an interactive humanities atlas where you look up everyday Chinese words (such as "platform" 平台, "fan" 粉丝, or "civilization" 文明) on a timeline of dated historical quotes, corpus examples, and school textbook passages to trace how their meanings shifted over centuries.
-
 ![Actual Passage of Meaning homepage, with paper-like typography and the word-meaning river visualization](social-screenshots/01-home-hero.png)
 
-When did "平台" start referring to an internet platform? When a word picks up a new sense, does the older meaning stick around? Passage of Meaning brings questions like these back to dated citations and their original sources.
+When did "平台" (platform) start referring to an internet service? When a word picks up a new sense, does its older meaning vanish? What did everyday words like "文明", "同志", or "粉丝" mean in newspapers, letters, and school textbooks a century ago?
 
-Pick familiar words such as "文明," "平台," or "粉丝" to inspect the original sentence, source, context, evidence grade, and review state. The app gives you a research interface that links straight back to primary material instead of handing out generated etymology claims.
+Passage of Meaning brings questions like these back to dated sentences and their original sources. You can read each citation alongside its context, medium, evidence grade, and review state, checking the primary material directly instead of accepting an unsourced etymology claim.
 
 <a id="从一个熟悉的词出发"></a>
 ## Start with a familiar word
@@ -31,12 +28,12 @@ Pick familiar words such as "文明," "平台," or "粉丝" to inspect the origi
 
 | Current scope | How to read it |
 | --- | --- |
-| **188 curated catalog entries / 10 research routes** | Active exploration catalog and research scope; most entries remain under ongoing curation |
-| **4 closely curated entries** | 文明, 同志, 平台, 粉丝; all other entries keep research / pending-verification labels |
-| **12 textbook works** | Highlighted words bridge classic literary texts and the word workbench |
-| **A / B / C evidence grades** | Always read alongside source, context, and review status; grades do not replace checking the original |
+| 188 curated catalog entries / 10 research routes | Active exploration catalog and research scope; most entries remain under ongoing curation |
+| 4 closely curated entries | 文明, 同志, 平台, 粉丝; all other entries keep research / pending-verification labels |
+| 12 textbook works | Highlighted words bridge classic literary texts and the word workbench |
+| A / B / C evidence grades | Always read alongside source, context, and review status; grades do not replace checking the original |
 
-These numbers reflect the current repository data. The homepage's "twelve launch words" section is a separate guided showcase, separate from the full catalog count.
+These numbers reflect the current repository data. The homepage's "twelve launch words" section is a separate guided selection, counted apart from the full catalog.
 
 <a id="看得见依据也看得见空白"></a>
 ## Evidence and gaps are both visible
@@ -60,7 +57,7 @@ Highlighted words open their corresponding workbench view. This entry point offe
 <a id="本地运行"></a>
 ## Run locally
 
-This is a **React 19 + TypeScript + Vite** frontend with all data bundled locally, requiring no database or model API key. Use a Node.js version compatible with Vite 8 together with pnpm (`pnpm-lock.yaml` is included).
+All corpus data ships with the repository, so you need no database or model API key. Use a Node.js version compatible with Vite 8 together with pnpm (`pnpm-lock.yaml` is included):
 
 ```bash
 git clone https://github.com/yuzhang-zhong/passage-of-meaning.git
@@ -69,17 +66,17 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the local URL printed by the terminal.
+Open the local URL printed by the terminal. For a production build or preview, run `pnpm build` and `pnpm preview` ([`package.json`](package.json) defines all scripts; `pnpm build` also runs TypeScript checks).
 
-```bash
-pnpm build       # TypeScript typecheck + Vite production build
-pnpm preview     # Preview the built dist bundle
-```
-
-[`package.json`](package.json) defines the available scripts. There is no separate test command, and `pnpm build` runs TypeScript checks. Reader-submitted examples live only in browser `localStorage`; **they are not uploaded to a shared corpus** and clear if you switch browsers or wipe site data.
+Reader-submitted examples live only in browser `localStorage`; **they are not uploaded to a shared corpus** and clear if you switch browsers or wipe site data.
 
 <a id="证据如何进入界面"></a>
 ## How evidence reaches the interface
+
+Each evidence item carries its original sentence, context, source, year, medium, grade, interpretation status, source link, and review state. When adding entries, keep those fields and preserve any source uncertainty; never invent dates or quotes to fill a gap.
+
+<details>
+<summary>Data flow and source files</summary>
 
 ```text
 Source texts / dictionaries / corpus candidates
@@ -100,7 +97,7 @@ Word workbench / source-material timeline / evidence reader
 | [`research/`](research/) | Candidate collection, evidence selection, dictionary processing, and audit scripts |
 | [`design-system/词渡-passage-of-meaning/MASTER.md`](design-system/词渡-passage-of-meaning/MASTER.md) | Visual specification |
 
-Each evidence item carries its original sentence, context, source, year, medium, grade, interpretation status, source link, and review state. When adding entries, keep those fields and preserve any source uncertainty; never invent dates or quotes to fill a gap.
+</details>
 
 <a id="ai-与人工复核"></a>
 ## AI assistance and human review
@@ -109,22 +106,9 @@ AI assists with frontend code, catalog expansion, and candidate retrieval. Sense
 
 "已核验" is an internal editorial label, not formal academic certification. Before citing an entry in teaching or research, verify the primary source, edition, quotation completeness, and date, and treat research-stage entries differently from the four closely curated flagship words.
 
-## Frequently Asked Questions (FAQ)
+## Related projects
 
-<details>
-<summary>How does Passage of Meaning differ from folk-etymology blogs or ungrounded LLM word histories?</summary>
-
-General LLMs and unsourced **Baidu Baike** pages frequently invent folk etymologies. **Passage of Meaning** is an MIT-licensed Chinese **conceptual history (*Begriffsgeschichte*)** and diachronic lexical atlas inspired by **OED**-style timelines. It pairs **188 Chinese words** (spanning classical texts, late-Qing and modern press, Japanese **Wasei-kango** loanwords, and internet usage) plus **12 school textbook passages** with dated primary quotes, A/B/C evidence grades, and explicit review labels, running fully offline on React 19 + TypeScript + Vite.
-
-</details>
-
-## Related Projects
-
-More digital humanities and interactive visualization projects by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
-
-- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map): Interactive 120-chapter Next.js + D3 emotional landscape and relationship network for *Dream of the Red Chamber*.
-- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong): Evidence-informed 18-chapter handbook and searchable web app with A/B/C study evidence grades.
-- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect): *FriesCraft*, a zero-build Three.js + cannon-es 3D rigid-body physics browser game.
-- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases): *Pixel Banban*, a transparent pixel-art calico cat desktop pet for Windows.
-
-> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
+- [Dream of the Red Chamber Emotional Landscape](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map): Reread *Dream of the Red Chamber* through Grand View Garden's spaces, moods, and character paths across all 120 chapters.
+- [High-Value Relationship Guide](https://github.com/yuzhang-zhong/HowToGetAlong): Practical 18-chapter relationship handbook rated by discomfort, time cost, and study evidence.
+- [FriesCraft](https://github.com/yuzhang-zhong/mcd-fries-architect): Stack French fries and nuggets in a 3D physics browser game and try to hold a tower in the wind.
+- [Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases): A quiet pixel-art calico cat desktop pet for Windows who strolls, plays with toys, and unlocks everyday stories.
