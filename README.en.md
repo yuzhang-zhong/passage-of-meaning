@@ -18,7 +18,7 @@ When did "平台" (platform) start referring to an internet service? When a word
 
 Passage of Meaning brings questions like these back to dated sentences and their original sources. You can read each citation alongside its context, medium, evidence grade, and review state, checking the primary material directly instead of accepting an unsourced etymology claim.
 
-[How can you trace a Chinese word through dated examples?](https://yuzhang-zhong.github.io/passage-of-meaning/en/)
+[How can you trace a Chinese word through dated examples?](https://yuzhang-zhong.github.io/passage-of-meaning/)
 
 <a id="从一个熟悉的词出发"></a>
 ## Start with a familiar word

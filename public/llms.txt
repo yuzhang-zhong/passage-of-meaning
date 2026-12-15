@@ -30,8 +30,8 @@ Evidence grades and editorial review status describe different aspects of a cita
 
 - [Browse the curated word list](https://github.com/yuzhang-zhong/passage-of-meaning/blob/3499d4560d06b472e2e15586944de47142e5bcba/src/catalog.ts)
 - [Inspect the evidence audit](https://github.com/yuzhang-zhong/passage-of-meaning/blob/3499d4560d06b472e2e15586944de47142e5bcba/research/audit-evidence.mjs)
-- [English guide](https://yuzhang-zhong.github.io/passage-of-meaning/en/)
-- [想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/)
+- [English guide](https://yuzhang-zhong.github.io/passage-of-meaning/)
+- [想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/zh/)
 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)

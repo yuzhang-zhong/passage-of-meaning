@@ -16,7 +16,7 @@
 
 词渡把这些问题拉回带年份的原句与出处里去读。你可以沿着时间线对照原句、出处、语境、证据等级与复核状态，自己回到材料里看词义怎么流转，不用只凭一句来路不明的词源结论做判断。
 
-[想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/)
+[想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/zh/)
 
 ## 从一个熟悉的词出发
 
