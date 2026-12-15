@@ -15,3 +15,11 @@
 - [Inspect the evidence audit](https://github.com/yuzhang-zhong/passage-of-meaning/blob/3499d4560d06b472e2e15586944de47142e5bcba/research/audit-evidence.mjs)
 
 Evidence grades and editorial review status describe different aspects of a citation. Keep both when taking notes.
+
+## Three ways to read a date
+
+- [How do I cite a change in Chinese meaning?](https://yuzhang-zhong.github.io/passage-of-meaning/#citations)
+- [When does 平台 refer to an internet service?](https://yuzhang-zhong.github.io/passage-of-meaning/#platform)
+- [Which entries have closer editorial review?](https://yuzhang-zhong.github.io/passage-of-meaning/#coverage)
+- [Did 粉丝 stop referring to food?](https://yuzhang-zhong.github.io/passage-of-meaning/#fans)
+- [Is the earliest example the date a meaning began?](https://yuzhang-zhong.github.io/passage-of-meaning/#attestation)
