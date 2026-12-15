@@ -14,7 +14,7 @@
 
 「平台」什么时候开始指互联网服务？一个词生出新义之后，旧用法还在不在？「粉丝」「文明」「同志」这些天天都在用的词，在百年前的报刊、书信和课本里原本是什么意思？
 
-词渡把这些问题拉回带年份的原句与出处里去读。你可以沿着时间线对照原句、出处、语境、证据等级与复核状态，自己回到材料里看词义怎么流转，不用只凭一句来路不明的词源结论做判断。
+词渡是一份聚焦汉语词义演变与历史语料的数字人文交互图谱，把这些问题拉回带年份的原句与出处里去读。你可以沿着时间轴对照原句、出处、语境、证据分级与复核状态，或从课本名篇切入对照古今异义，自己回到材料里看词义怎么流转，不用只凭一句来路不明的词源结论做判断。
 
 [想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/zh/)
 
@@ -102,6 +102,18 @@ pnpm dev
 项目在界面开发、词表扩展和语料候选检索中引入了 AI 辅助，但词义归类、敏感语境排查、年份核对与材料取舍仍由人工逐条把关，相关研究脚本和筛选记录也留在仓库里供追溯。
 
 「已核验」属于项目内部编辑状态，不等同于正式学术认证。用于引用、教学或论文写作前，请回到原始文献核对版本、引文完整性与年代，并注意区分 4 个精校词条与其余研究期词条。
+
+<details>
+<summary>English overview & common scenarios</summary>
+
+**Passage of Meaning (词渡)** is an interactive corpus atlas for exploring Chinese semantic change, word history, and Chinese word evolution across centuries. Built with React, TypeScript, and Vite, it runs locally with bundled datasets and requires no database or external API key.
+
+- **Dated citations & A/B/C evidence**: Trace diachronic Chinese etymology through dated citations, source contexts, A/B/C evidence grades, and explicit review labels across 188 catalog entries (including 4 closely reviewed entries: `文明`, `同志`, `平台`, `粉丝`).
+- **Classic textbook passages**: Jump from highlighted words in 12 school textbook passages straight into five comparative views covering meaning, evidence, media, stability, and scholarly disputes.
+
+Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/passage-of-meaning/).
+
+</details>
 
 ## 相关项目
 
