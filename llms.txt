@@ -5,8 +5,8 @@
 
 ## Guides
 
-- [How can you trace a Chinese word through dated examples?](https://yuzhang-zhong.github.io/passage-of-meaning/en/)
-- [想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/)
+- [How can you trace a Chinese word through dated examples?](https://yuzhang-zhong.github.io/passage-of-meaning/)
+- [想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/zh/)
 - [GitHub README](https://github.com/yuzhang-zhong/passage-of-meaning#readme)
 
 ## Sources
