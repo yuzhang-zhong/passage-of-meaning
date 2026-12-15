@@ -20,6 +20,8 @@ Passage of Meaning brings questions like these back to dated sentences and their
 
 [How can you trace a Chinese word through dated examples?](https://yuzhang-zhong.github.io/passage-of-meaning/)
 
+[When does 平台 refer to an internet service?](https://yuzhang-zhong.github.io/passage-of-meaning/#platform) The atlas records a digital use in a 2020 policy study. A 2021 example describes matching participants online. Compare the 2020 landscape description where someone could stand on a physical platform. Both meanings were in use.
+
 <a id="从一个熟悉的词出发"></a>
 ## Start with a familiar word
 

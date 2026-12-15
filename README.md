@@ -18,6 +18,8 @@
 
 [想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/zh/)
 
+[「平台」何时已指互联网服务？](https://yuzhang-zhong.github.io/passage-of-meaning/zh/#platform) 收录的 2020 年政策研究已出现数字义，2021 年材料进一步谈到网络匹配。对照同在 2020 年的景观介绍，那里的人可以站在平台上。两义当时并存。
+
 ## 从一个熟悉的词出发
 
 1. 挑一条研究路线。从概念翻译、社会身份、市场生活到平台文化，在词表中搜索或筛选。
