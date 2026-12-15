@@ -18,11 +18,11 @@ Evidence grades and editorial review status describe different aspects of a cita
 
 ## Three ways to read a date
 
-- [How do I cite a change in Chinese meaning?](https://yuzhang-zhong.github.io/passage-of-meaning/#citations)
-- [When does 平台 refer to an internet service?](https://yuzhang-zhong.github.io/passage-of-meaning/#platform)
-- [Which entries have closer editorial review?](https://yuzhang-zhong.github.io/passage-of-meaning/#coverage)
-- [Did 粉丝 stop referring to food?](https://yuzhang-zhong.github.io/passage-of-meaning/#fans)
-- [Does the first dated example prove when a meaning was invented?](https://yuzhang-zhong.github.io/passage-of-meaning/#attestation)
+- [What should I save before calling an example the earliest use?](https://yuzhang-zhong.github.io/passage-of-meaning/#citations)
+- [Where can I cite a modern Chinese sense with its source?](https://yuzhang-zhong.github.io/passage-of-meaning/#platform)
+- [Which words in the visual dictionary have had a closer review?](https://yuzhang-zhong.github.io/passage-of-meaning/#coverage)
+- [When does 粉丝 mean noodles, and when does it mean fans?](https://yuzhang-zhong.github.io/passage-of-meaning/#fans)
+- [Does the first dated example tell us when a meaning was invented?](https://yuzhang-zhong.github.io/passage-of-meaning/#attestation)
 
 ## Interactive example
 
