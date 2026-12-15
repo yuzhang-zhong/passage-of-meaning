@@ -10,7 +10,7 @@
 
 </div>
 
-![词渡真实首页截图，展示纸感排版与词义河流视觉](social-screenshots/01-home-hero.png)
+<a href="social-screenshots/01-home-hero.png"><img src="social-screenshots/01-home-hero.png" width="568" alt="词渡真实首页截图，展示纸感排版与词义河流视觉" /></a>
 
 「平台」什么时候开始指互联网服务？一个词生出新义之后，旧用法还在不在？「粉丝」「文明」「同志」这些天天都在用的词，在百年前的报刊、书信和课本里原本是什么意思？
 
@@ -38,7 +38,7 @@
 
 ## 看得见依据，也看得见空白
 
-![词渡证据与稳定度视角的真实截图](social-screenshots/03-evidence-stability.png)
+<a href="social-screenshots/03-evidence-stability.png"><img src="social-screenshots/03-evidence-stability.png" width="568" alt="词渡证据与稳定度视角的真实截图" /></a>
 
 - 时间轴上的每个点都是一则具体材料。主时间轴筛选「语料事实」并按年份排列，暂无合格材料的义项会直接留空。
 - 材料年份不等于首次出现年份。1902 年的一句用例说明那个时间点已有可核对的用法，但不能据此断定此前从未出现。
@@ -48,7 +48,7 @@
 <details>
 <summary>另一个阅读入口：从课本名篇回到词史</summary>
 
-![课本名篇阅读入口的真实截图](social-screenshots/04-textbook-literature.png)
+<a href="social-screenshots/04-textbook-literature.png"><img src="social-screenshots/04-textbook-literature.png" width="568" alt="课本名篇阅读入口的真实截图" /></a>
 
 点击页面中的高亮词即可跳进对应的研究视图。课文入口提供一条贴近日常记忆的阅读路径，并不追求穷尽整套教材的词汇或版本史。
 

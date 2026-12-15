@@ -12,7 +12,7 @@ Compare dated examples of a Chinese word across centuries, then go back to the s
 
 </div>
 
-![Actual Passage of Meaning homepage, with paper-like typography and the word-meaning river visualization](social-screenshots/01-home-hero.png)
+<a href="social-screenshots/01-home-hero.png"><img src="social-screenshots/01-home-hero.png" width="568" alt="Actual Passage of Meaning homepage, with paper-like typography and the word-meaning river visualization" /></a>
 
 When did "平台" (platform) start referring to an internet service? When a word picks up a new sense, does its older meaning vanish? What did everyday words like "文明", "同志", or "粉丝" mean in newspapers, letters, and school textbooks a century ago?
 
@@ -42,7 +42,7 @@ These numbers reflect the current repository data. The homepage's "twelve launch
 <a id="看得见依据也看得见空白"></a>
 ## Evidence and gaps are both visible
 
-![Actual evidence and stability views in Passage of Meaning](social-screenshots/03-evidence-stability.png)
+<a href="social-screenshots/03-evidence-stability.png"><img src="social-screenshots/03-evidence-stability.png" width="568" alt="Actual evidence and stability views in Passage of Meaning" /></a>
 
 - Each timeline node represents a concrete source item. The main timeline displays "语料事实" (corpus facts) sorted by year, and senses with no qualifying citation stay visibly blank.
 - A source year shows when inspectable usage existed, not the first time the word was ever used. An example from 1902 confirms usage in 1902 without claiming no earlier text exists.
@@ -52,7 +52,7 @@ These numbers reflect the current repository data. The homepage's "twelve launch
 <details>
 <summary>Another entry point: from textbook literature to word histories</summary>
 
-![Actual textbook-literature entry screen](social-screenshots/04-textbook-literature.png)
+<a href="social-screenshots/04-textbook-literature.png"><img src="social-screenshots/04-textbook-literature.png" width="568" alt="Actual textbook-literature entry screen" /></a>
 
 Highlighted words open their corresponding workbench view. This entry point offers a familiar reading path into word history while leaving broader textbook coverage open to expansion.
 
