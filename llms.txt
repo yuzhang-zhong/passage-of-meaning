@@ -1,7 +1,16 @@
 # Passage of Meaning
 
-> Passage of Meaning is an interactive atlas of Chinese semantic change. Its catalog contains 188 words. Four entries have received closer editorial review so far, covering 文明, 同志, 平台 and 粉丝.
+> Explore Chinese word histories with dated quotations in a free local atlas. Compare meanings and original sources without a database or a model API key.
 > 词渡用有年代和出处的例句展示汉语词义演变。目录收录 188 个词，目前重点精校了「文明」「同志」「平台」「粉丝」四个词。其余词条保留研究进度。
+
+## Getting started
+
+- [Compare two dated uses of one word](https://yuzhang-zhong.github.io/passage-of-meaning/#start)
+- [Corpus and setup](https://github.com/yuzhang-zhong/passage-of-meaning/blob/main/README.en.md#run-locally)
+
+In the cloned project, use pnpm and a Node.js version compatible with Vite 8. Start the server and open the address it prints.
+
+Search for 平台 (platform). Pick two points on its timeline and compare the source passages. A dated example confirms usage by that date. The word may be older.
 
 ## Guides
 
