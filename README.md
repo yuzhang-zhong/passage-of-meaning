@@ -104,12 +104,12 @@ pnpm dev
 「已核验」属于项目内部编辑状态，不等同于正式学术认证。用于引用、教学或论文写作前，请回到原始文献核对版本、引文完整性与年代，并注意区分 4 个精校词条与其余研究期词条。
 
 <details>
-<summary>English overview & common scenarios</summary>
+<summary>English overview: Chinese semantic change & word history corpus atlas</summary>
 
 **Passage of Meaning (词渡)** is an interactive corpus atlas for exploring Chinese semantic change, word history, and Chinese word evolution across centuries. Built with React, TypeScript, and Vite, it runs locally with bundled datasets and requires no database or external API key.
 
-- **Dated citations & A/B/C evidence**: Trace diachronic Chinese etymology through dated citations, source contexts, A/B/C evidence grades, and explicit review labels across 188 catalog entries (including 4 closely reviewed entries: `文明`, `同志`, `平台`, `粉丝`).
-- **Classic textbook passages**: Jump from highlighted words in 12 school textbook passages straight into five comparative views covering meaning, evidence, media, stability, and scholarly disputes.
+- **Dated citations & A/B/C evidence**: Trace diachronic Chinese etymology and word history through dated citations, source contexts, A/B/C evidence grades, and explicit review labels across 188 catalog entries (including 4 closely reviewed entries: `文明`, `同志`, `平台`, `粉丝`).
+- **Classic textbook passages**: Jump from highlighted words in 12 school textbook passages straight into the corpus atlas to compare Chinese semantic change across meaning, evidence, media, stability, and scholarly disputes.
 
 Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/passage-of-meaning/).
 
