@@ -1,0 +1,59 @@
+# Passage of Meaning
+
+> Explore Chinese word histories with dated quotations in a free local atlas. Compare meanings and original sources without a database or a model API key.
+> 词渡用有年代和出处的例句展示汉语词义演变。目录收录 188 个词，目前重点精校了「文明」「同志」「平台」「粉丝」四个词。其余词条保留研究进度。
+
+This is the long version of [llms.txt](https://yuzhang-zhong.github.io/passage-of-meaning/llms.txt). It answers the questions that the short version only links to.
+
+## What the atlas contains
+
+The catalog lists 188 Chinese words. Four of them, 文明, 同志, 平台 and 粉丝, have had a closer editorial review so far. The other entries show their research status, so filter by review status before comparing words.
+
+The atlas also links 12 textbook passages to the words they use. Each example keeps its source, year, medium and an A, B or C evidence grade. Evidence grades and editorial review status describe different aspects of a citation. Keep both when taking notes.
+
+## Run it locally
+
+```bash
+git clone https://github.com/yuzhang-zhong/passage-of-meaning.git
+cd passage-of-meaning && pnpm install --frozen-lockfile && pnpm dev
+```
+
+Use a Node.js version compatible with Vite 8 and open the address the server prints. The data ships with the app, so it needs no database or model API key. Personal notes stay in the browser.
+
+## How can you trace a Chinese word through dated examples?
+
+Open 平台 and select two examples from different periods. Cover the definition and ask what a person can do on that 平台 in each sentence. Reveal the surrounding passage, the type of source and the recorded year. Note whether an older sense is still in use.
+
+## Three ways to read a date
+
+### How do I cite a change in Chinese meaning?
+
+Choose a word and save the surrounding passage, publication, date and sense label. Keep a link to the underlying text. In a reading note, separate the words in the passage from the interpretation supplied by the atlas. [Read on the site](https://yuzhang-zhong.github.io/passage-of-meaning/#citations)
+
+### When does 平台 refer to an internet service?
+
+The atlas records a digital use in a 2020 policy study. A 2021 example describes matching participants online. Compare a 2020 landscape description where someone could stand on a physical platform. Both meanings were in use. [Read on the site](https://yuzhang-zhong.github.io/passage-of-meaning/#platform)
+
+### Which entries have closer editorial review?
+
+Four of the 188 words have had closer review so far: 文明, 同志, 平台 and 粉丝. Filter by review status before comparing counts across words. Unequal coverage can make a change look sudden. [Read on the site](https://yuzhang-zhong.github.io/passage-of-meaning/#coverage)
+
+### Did 粉丝 stop referring to food?
+
+A 2002 food standard uses the noodle sense. A 2013 example describes organized admirers and a 2017 example counts online followers. A 2018 food notice still uses the older sense. Apply the same side-by-side reading to 同志. [Read on the site](https://yuzhang-zhong.github.io/passage-of-meaning/#fans)
+
+### Does the first dated example prove when a meaning was invented?
+
+No. Suppose the earliest example in a collection is dated 2021. Finding a verified example from 2020 changes the earliest documented use in that collection, and the meaning could still be older. Record the source, evidence grade and review status with each date before revising the timeline. [Read on the site](https://yuzhang-zhong.github.io/passage-of-meaning/#attestation)
+
+## Guides
+
+- [How can you trace a Chinese word through dated examples?](https://yuzhang-zhong.github.io/passage-of-meaning/)
+- [想知道「平台」什么时候有了新义，怎么沿原句查证？](https://yuzhang-zhong.github.io/passage-of-meaning/zh/)
+- [GitHub README](https://github.com/yuzhang-zhong/passage-of-meaning#readme)
+
+## Sources
+
+- [Browse the curated word list](https://github.com/yuzhang-zhong/passage-of-meaning/blob/3499d4560d06b472e2e15586944de47142e5bcba/src/catalog.ts)
+- [Inspect the evidence audit](https://github.com/yuzhang-zhong/passage-of-meaning/blob/3499d4560d06b472e2e15586944de47142e5bcba/research/audit-evidence.mjs)
+- [Source for the 文明 example](https://github.com/yuzhang-zhong/passage-of-meaning/blob/abc2cacfe6774fbc3f6451b445bdc12742547fd5/social-screenshots/02-civilization-timeline.png)
