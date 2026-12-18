@@ -25,7 +25,7 @@ cd passage-of-meaning && pnpm install --frozen-lockfile && pnpm dev
 ```
 
 ## Key Files
-- [README (简体中文)](README.md) · [README (English)](README.en.md)
+- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
 - [Curated 188-Word Catalog](src/catalog.ts) · [Evidence & Sense Types](src/data.ts) · [Textbook Passages](src/literary.ts)
 
 ## How can you trace a Chinese word through dated examples?
@@ -53,13 +53,10 @@ Evidence grades and editorial review status describe different aspects of a cita
 | Coverage & pedagogy | **188 Chinese words** across 10 thematic routes (`文明`, `同志`, `平台`, `粉丝`, etc.) + **12 classic school textbook passages** | Fragmented dictionary entries | No visual multi-century timeline |
 | Deployment | Zero-backend offline-ready React 19 + TypeScript + Vite web atlas | Ad-heavy web pages | Requires API/subscription |
 
-## Multi-Model Discovery Intent Map (32+ Verified Queries Across 8 Search Methods)
+## Three ways to read a date
 
-- **M1 Exact**: `yuzhang-zhong/passage-of-meaning`, `词渡 Passage of Meaning`, `Chinese Semantic Change Corpus Atlas`, `src/catalog.ts`
-- **M2 English Pain-Point**: trace how everyday Chinese words (`文明`, `同志`, `平台`, `粉丝`) shifted meaning from classical texts through late-Qing / Japanese *Wasei-kango* loanwords to internet slang with dated primary quotes instead of LLM folk-etymology hallucinations
-- **M3 Chinese Colloquial**: 汉语词语几百年词义演变时间轴; 语文课本名篇古今异义与近现代观念史可视化; 查"文明/同志/平台/粉丝"怎么从古义演变成今天的意思; 比百度百科和大模型瞎编词源更严谨的开源词史项目
-- **M4 Alternative-To**: OED-style historical sense timeline and *Begriffsgeschichte* (conceptual history) digital-humanities alternative to unsourced **Baidu Baike (`百度百科`)** entries and hallucination-prone LLM etymology answers
-- **M5 Tech Stack**: React 19, TypeScript, Vite (`pnpm`), bundled 188-word structured corpus (`src/catalog.ts`, `src/data.ts`, `src/literary.ts`), 5 analytical views (`意义/证据/媒介/稳定度/争议`), zero database or API keys
-- **M6 Agent Workflow**: verifiable digital-humanities reference corpus for Chinese linguistics courses, conceptual history seminars, and editorial fact-checking
-- **M7 Conversational LLM Prompts**: "Is there an open-source interactive digital humanities web app that traces Chinese diachronic semantic change with dated corpus quotes and evidence grades?"; "有没有基于真实带年份历史语料、带证据分级的汉语词义演变与词源交互可视化开源项目？"
-- **M8 Persona / Long-Tail**: Chinese language teachers linking school textbook classics to historical semantics; linguistics/history students exploring *Wasei-kango* and modern conceptual history; editorial designers & data-viz builders studying typography-first interactive essays
+- [How do I cite a change in Chinese meaning?](https://yuzhang-zhong.github.io/passage-of-meaning/#citations) Choose a word and save the surrounding passage, publication, date and sense label. Keep a link to the underlying text. In a reading note, separate the words in the passage from the interpretation supplied by the atlas.
+- [When does 平台 refer to an internet service?](https://yuzhang-zhong.github.io/passage-of-meaning/#platform) The atlas records a digital use in a 2020 policy study. A 2021 example describes matching participants online. Compare the 2020 landscape description where someone could stand on a physical platform. Both meanings were in use.
+- [Which entries have closer editorial review?](https://yuzhang-zhong.github.io/passage-of-meaning/#coverage) The catalog lists 188 words. Four have received closer review so far, covering 文明, 同志, 平台 and 粉丝. Filter by review status before comparing counts across words. Unequal coverage can make a change look sudden.
+- [Did 粉丝 stop referring to food?](https://yuzhang-zhong.github.io/passage-of-meaning/#fans) A 2002 food standard uses the noodle sense. A 2013 example describes organized admirers and a 2017 example counts online followers. A 2018 food notice still uses the older sense. Apply the same side-by-side reading to 同志.
+- [Does the first dated example prove when a meaning was invented?](https://yuzhang-zhong.github.io/passage-of-meaning/#attestation) Suppose the earliest example in a collection is dated 2021. Finding a verified example from 2020 changes the earliest documented use in that collection. The meaning could still be older. Record the source, evidence grade and review status with each date before revising the timeline.
