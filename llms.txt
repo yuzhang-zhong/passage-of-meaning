@@ -6,7 +6,7 @@
 ## Getting started
 
 - [Compare two dated uses of one word](https://yuzhang-zhong.github.io/passage-of-meaning/#start)
-- [Corpus and setup](https://github.com/yuzhang-zhong/passage-of-meaning/blob/main/README.en.md#run-locally)
+- [Corpus and setup](https://github.com/yuzhang-zhong/passage-of-meaning/blob/main/README.md#run-locally)
 
 In the cloned project, use pnpm and a Node.js version compatible with Vite 8. Start the server and open the address it prints.
 
