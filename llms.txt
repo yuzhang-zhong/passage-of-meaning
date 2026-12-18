@@ -37,3 +37,7 @@ Evidence grades and editorial review status describe different aspects of a cita
 
 - [Zoom in on a meaning.](https://yuzhang-zhong.github.io/passage-of-meaning/#exhibit) Follow the Chinese word 文明 through the dictionary. The timeline shows the dates. The evidence view lets you check the support for a reading.
 - [Source for the example](https://github.com/yuzhang-zhong/passage-of-meaning/blob/abc2cacfe6774fbc3f6451b445bdc12742547fd5/social-screenshots/02-civilization-timeline.png)
+
+## Optional
+
+- [Full text](https://yuzhang-zhong.github.io/passage-of-meaning/llms-full.txt): longer answers to the questions above
