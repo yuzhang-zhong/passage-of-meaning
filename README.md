@@ -133,6 +133,6 @@ No. Reader-submitted examples stay in browser `localStorage` and clear if you sw
 ## Related projects
 
 - [Dream of the Red Chamber Emotional Landscape](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map): Reread *Dream of the Red Chamber* through Grand View Garden's spaces, moods, and character paths across all 120 chapters.
-- [High-Value Relationship Guide](https://github.com/yuzhang-zhong/HowToGetAlong): Practical 18-chapter relationship handbook rated by discomfort, time cost, and study evidence.
+- [How to Get Along](https://github.com/yuzhang-zhong/HowToGetAlong): Practical 18-chapter relationship handbook rated by discomfort, time cost, and study evidence.
 - [FriesCraft](https://github.com/yuzhang-zhong/mcd-fries-architect): Stack French fries and nuggets in a 3D physics browser game and try to hold a tower in the wind.
 - [Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases): A quiet pixel-art calico cat desktop pet for Windows who strolls, plays with toys, and unlocks everyday stories.
